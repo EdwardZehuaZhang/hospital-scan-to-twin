@@ -1,6 +1,6 @@
 <!-- ez-banner:start -->
 <p align="center">
-  <a href="https://edwardzehuazhang.com"><img src=".github/assets/banner.png" alt="Hospital Scan To Twin, by Edward Zhang" width="100%"></a>
+  <a href="https://edwardzehuazhang.com"><img src=".github/assets/banner.png" alt="Hospital Scan to Twin, by Edward Zhang" width="100%"></a>
 </p>
 <!-- ez-banner:end -->
 
