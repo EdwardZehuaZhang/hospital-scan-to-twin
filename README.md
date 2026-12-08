@@ -1,3 +1,9 @@
+<!-- ez-banner:start -->
+<p align="center">
+  <a href="https://edwardzehuazhang.com"><img src=".github/assets/banner.png" alt="Hospital Scan To Twin, by Edward Zhang" width="100%"></a>
+</p>
+<!-- ez-banner:end -->
+
 # Scanning a hospital that cannot close
 
 Code, annotations and results for a NUS Undergraduate Research Experience (CDE2605R) study of handheld SLAM LiDAR
@@ -63,3 +69,21 @@ predictions and per-object metrics here are coordinates and numbers only.
 
 Code: MIT (see `LICENSE`). Third-party models (Grounding DINO, Segment Anything, Hunyuan3D-2, SpatialLM, Sonata)
 keep their own licences; SpatialLM 1.1 and Sonata weights are CC-BY-NC-4.0.
+
+<!-- ez-footer:start -->
+---
+
+<p align="center">
+  <a href="https://edwardzehuazhang.com"><img src=".github/assets/footer.png" alt="Edward Zhang, built in Singapore" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://edwardzehuazhang.com">Website</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/EdwardZehuaZhang">GitHub</a> &nbsp;&middot;&nbsp;
+  <a href="https://www.kelin.studio">Kelin Studio</a>
+</p>
+
+<p align="center">
+  <sub>MIT License. Built by <a href="https://edwardzehuazhang.com">Edward Zhang</a> in Singapore.</sub>
+</p>
+<!-- ez-footer:end -->
