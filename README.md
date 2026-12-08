@@ -74,7 +74,7 @@ keep their own licences; SpatialLM 1.1 and Sonata weights are CC-BY-NC-4.0.
 ---
 
 <p align="center">
-  <a href="https://edwardzehuazhang.com"><img src=".github/assets/footer.png" alt="Edward Zhang, built in Singapore" width="100%"></a>
+  <a href="https://edwardzehuazhang.com"><img src=".github/assets/footer.png" alt="Edward Zhang, Creative Technologist" width="100%"></a>
 </p>
 
 <p align="center">
@@ -84,6 +84,6 @@ keep their own licences; SpatialLM 1.1 and Sonata weights are CC-BY-NC-4.0.
 </p>
 
 <p align="center">
-  <sub>MIT License. Built by <a href="https://edwardzehuazhang.com">Edward Zhang</a> in Singapore.</sub>
+  <sub>MIT License. Built by <a href="https://edwardzehuazhang.com">Edward Zhang</a>.</sub>
 </p>
 <!-- ez-footer:end -->
